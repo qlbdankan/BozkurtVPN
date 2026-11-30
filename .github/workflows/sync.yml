@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Download latest list
-        run: curl -fsSL -o BozkurtVPN.txt https://raw.githubusercontent.com/ShatakVPN/ConfigForge-V2Ray/main/configs/vless.txt
+        run:         run: curl -fsSL -o BozkurtVPN.txt https://raw.githubusercontent.com/ShatakVPN/ConfigForge-V2Ray/main/configs/vless.txt && sed -i 's/ShatakVPN/BozkurtVPN/g' BozkurtVPN.txt
       - name: Commit if changed
         run: |
           git config user.name "Bozkurt VPN"
